@@ -8,6 +8,11 @@ categories: poems
 published: true
 ---
 
+
+de jour en jour des générations  
+vers demain viennent s'assoir  
+émerveillées   
+
 sur les bancs d'école  
-des générations attentives   
+ces générations attentives   
 bâtissent la beauté de demain  
