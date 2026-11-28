@@ -10,8 +10,9 @@ published: true
 
 
 de jour en jour des générations  
-vers demain viennent s'assoir  
+vers demain viennent s'asseoir  
 émerveillées   
+à l'ombre des montagnes  
 
 sur les bancs d'école  
 ces générations attentives   
