@@ -5,7 +5,7 @@ layout: post
 title: réadaptation
 date: 2026-10-31
 categories: poems
-published: false
+published: true
 ---
 
 je réapprends à marcher  
