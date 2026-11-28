@@ -12,3 +12,5 @@ les reconsidérant
 ne me dérangent plus  
 
 *Jazzy Ultra Light*  
+
+<img src="{{ site.baseurl }}/assets/figures/jazzy-ultra-light.png" alt="Jazzy Ultra Light">
