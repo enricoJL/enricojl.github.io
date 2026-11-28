@@ -10,7 +10,7 @@ Recueil de poésie — 37 poèmes et proses, ~70 pages
 
 Trois mouvements : **mirage**, **prison**, **transparence**.
 
-Manuscrit terminé — *à la recherche d'une maison d'édition.*
+Manuscrit retravaillé — *à la recherche d'une maison d'édition.*
 
 ## à partir d'ici
 
