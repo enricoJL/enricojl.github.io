@@ -7,7 +7,7 @@ categories: carnet
 published: true
 ---
 
-Parfois, je suis découragé, hésitant et craintif. D'autres fois, j'ai l'impression de pouvoir accomplir toutes choses. Je me demande à quel point je suis dépendant de mon entourage, à quel point mon environnement détermine mes capacités et ma performance. 
+Parfois, je suis découragé, hésitant ou craintif. D'autres fois, j'ai l'impression de pouvoir accomplir toutes choses. Je me demande à quel point je suis dépendant de mon entourage, à quel point mon environnement détermine mes capacités et ma performance. 
 
 Je ne sais pas trop dans quelle boîte on pourrait me catégoriser. Je ne suis certainement pas normal. Encore là, ça dépend avec qui je suis. J'ai mes faiblesses, même de grandes faiblesses, mais je sais bien réussir quand je suis entouré de gens qui m'encouragent et qui m'appuient. Par contre, je fige et je peux même être dysfonctionnel quand je ne bénéficie pas de la confiance des autres. Je me sens très vulnérable. 
 
