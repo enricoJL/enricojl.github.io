@@ -8,7 +8,7 @@ permalink: /preparation/
 
 Recueil de poésie — 37 poèmes, ~66 pages
 
-Trois mouvements : **mirage**, **prison**, **transparence**.
+Trois mouvements : **le mirage**, **la prison**, **la transparence**.
 
 Manuscrit prêt — *à la recherche d'une maison d'édition.*
 
