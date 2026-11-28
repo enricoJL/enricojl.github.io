@@ -2,7 +2,7 @@
 tags: journal
 layout: post
 title: "La docilité du rêve"
-date: 2026-11-28
+date: 2006-10-25
 categories: carnet
 published: true
 ---
