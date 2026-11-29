@@ -1,6 +1,4 @@
 ---
-tags:
-  - resilience
 layout: post
 title: réadaptation
 date: 2026-10-31
@@ -8,7 +6,7 @@ categories: poems
 published: true
 ---
 
-je réapprends à marcher  
+je réapprends à marcher  
 et cette fois-ci sûrement  
 c'est la bonne  
 
@@ -22,7 +20,7 @@ retravailler la démarche 
 comprendre la séquence des pas  
 un après l'autre  
 
-coordonner le tout   
+coordonner le tout  
 renouer les tendons  
 reprendre  
 recommencer  
