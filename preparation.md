@@ -6,7 +6,7 @@ permalink: /preparation/
 
 ## entre l'image et la mer
 
-Recueil de poésie — 37 poèmes, ~66 pages
+Recueil de poésie — 38 poèmes, ~70 pages
 
 Trois mouvements : **le mirage**, **la prison**, **la transparence**.
 
