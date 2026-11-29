@@ -10,30 +10,30 @@ je réapprends à marcher
 et cette fois-ci sûrement  
 c'est la bonne  
 
-le patron de marche  
-les muscles  
-le squelette  
-tout est à refaire  
+le patron de marche  
+les muscles  
+le squelette  
+tout est à refaire  
 
-je dois reconstruire les liens  
-retravailler la démarche  
+je dois reconstruire les liens  
+retravailler la démarche  
 comprendre la séquence des pas  
-un après l'autre  
+un après l'autre  
 
 coordonner le tout  
-renouer les tendons  
-reprendre  
-recommencer  
-sans me décourager  
+renouer les tendons  
+reprendre  
+recommencer  
+sans me décourager  
 encore et encore  
 
-espérer me déplacer  
+espérer me déplacer  
 sans artifices  
-ni bizarreries  
+ni bizarreries  
 sans rien qui accroche  
-dans les jointures  
+dans les jointures  
 
-debout  
-fluide  
-présent  
+debout  
+fluide  
+présent  
 dans un monde en mouvement  
