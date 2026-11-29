@@ -10,7 +10,7 @@ Recueil de poésie — 38 poèmes, ~70 pages
 
 Trois mouvements : **le mirage**, **la prison**, **la transparence**.
 
-Manuscrit prêt — *à la recherche d'une maison d'édition.*
+Le manuscrit est presque prêt — *à la recherche d'une maison d'édition.*
 
 ## à partir d'ici
 
