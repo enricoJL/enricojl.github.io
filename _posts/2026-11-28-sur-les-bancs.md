@@ -3,7 +3,7 @@ tags:
   - "#poésie"
 layout: post
 title: sur les bancs
-date: 2026-10-10
+date: 2026-11-28
 categories: poems
 published: true
 ---
