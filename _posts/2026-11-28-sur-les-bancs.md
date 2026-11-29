@@ -9,7 +9,7 @@ published: true
 ---
 
 
-de jour en jour des générations  
+de jour en jour, des générations  
 vers demain viennent s'asseoir     
 à l'ombre des montagnes  
 
