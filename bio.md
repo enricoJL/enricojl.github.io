@@ -4,6 +4,8 @@ title: bio
 permalink: /bio/
 ---
 
+*Texte produit avec l'aide de l'intelligence artificielle.*
+
 Enrico J. Lévesque est un homme construit sur une tension féconde : le jour, il cartographie des structures ; le soir, il traverse des gouffres en poésie.  Informaticien de profession, il habite l'espace entre la structure et l'essence. Poète de l'ombre depuis plus de trente ans. 
 
 ## I. Son accident et sa mission
